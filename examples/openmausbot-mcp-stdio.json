@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "wechat-ilink": {
+      "command": "node",
+      "args": [
+        "/abs/path/to/openmausbot-wechat-ilink/src/cli.js",
+        "mcp"
+      ],
+      "env": {
+        "WECHAT_ILINK_STATE_DIR": "~/.openmausbot-wechat-ilink"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+openmausbot-wechat-ilink
+
+This project implements a Tencent iLink Bot protocol client, OpenMausBot MCP Server,
+and OpenMausBot Bot API bidirectional bridge for personal WeChat.
+
+Protocol & Reference Attributions:
+- dsh-im (https://github.com/xmanrui/dsh-im), MIT License:
+  Tencent iLink Bot HTTP long-polling protocol (get_bot_qrcode, get_qrcode_status,
+  msg/notifystart, getupdates, sendmessage, getconfig, sendtyping, getuploadurl,
+  C2C CDN AES-128-ECB encrypted media transfer, and X-WECHAT-UIN / iLink client headers).
+- Fei-Craft/DS-Bot (https://github.com/Fei-Craft/DS-Bot), Apache-2.0 / MIT-ported
+  weixin.js reference adapter:
+  Monotonic context_token persistence paired with batch cursor advancement,
+  trusted baseurl/CDN origin boundary checks, and quoted reply / surrogate-safe chunking patterns.
+- OpenMausBot (https://github.com/milind-soni/OpenMausBot), Apache-2.0:
+  Bot API (/hooks/api/bots/<botId>/messages) and Custom MCP Server integration contracts.

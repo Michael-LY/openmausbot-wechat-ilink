@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "wechat-ilink": {
+      "type": "http",
+      "url": "http://127.0.0.1:3912/mcp",
+      "headers": {
+        "Authorization": "Bearer REPLACE_WITH_WECHAT_MCP_HTTP_TOKEN"
+      }
+    }
+  }
+}

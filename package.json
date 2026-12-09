@@ -1,0 +1,52 @@
+{
+  "name": "openmausbot-wechat-ilink",
+  "version": "0.1.0",
+  "description": "OpenMausBot plugin & bridge for personal WeChat via Tencent iLink Bot HTTP long-polling protocol (MCP Server + Bot API Bridge)",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Michael-LY/openmausbot-wechat-ilink.git"
+  },
+  "keywords": [
+    "openmausbot",
+    "wechat",
+    "weixin",
+    "ilink",
+    "mcp",
+    "mcp-server"
+  ],
+  "files": [
+    "src/",
+    "examples/",
+    "docs/",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    ".env.example"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "main": "./src/index.js",
+  "bin": {
+    "openmausbot-wechat-ilink": "./src/cli.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node ./src/cli.js",
+    "mcp": "node ./src/cli.js mcp",
+    "mcp:http": "node ./src/cli.js mcp-http",
+    "bridge": "node ./src/cli.js bridge",
+    "login": "node ./src/cli.js login",
+    "status": "node ./src/cli.js status",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "qrcode": "^1.5.4",
+    "zod": "^3.25.0"
+  }
+}
